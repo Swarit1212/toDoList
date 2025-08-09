@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/dark.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head >
+<body class="bg-gradient-to-r from-[#0a0813] to-blue-950 font-serif">
+    <header>
+        <div id="Title" class="flex flex-col justify-center items-center text-white h-25 text-2xl shadow  ">
+            <div>
+                TO-DO LIST 
+            </div>
+            <div id="titleText" class="flex justify-center items-center text-white h-6 text-sm shadow">
+                Stay Organized
+            </div>
+        </div>
+    </header>
+
+    <main class="flex flex-col justify-center  items-center">
+        <div id="addition" class="flex flex-col justify-evenly items-center h-[8rem] w-[36rem] mt-6 bg-[#1F2937] rounded-md">
+            <input type="text" id="addTasksName" class="h-[3rem] w-[33rem] bg-[#374151] rounded-md text-white pl-4" placeholder="What Needs To Be Done">         
+            </input>
+            <div id="addTasksData" class="flex gap-4 h-[3rem] w-[33rem]  rounded-md">
+                <div class="flex items-center w-4/6 bg-[#374151] mr-8 rounded-md pl-4 text-white">   
+                    <input id="datetime"  placeholder="dd-mm-yyyy --:-- ">
+                    <button id="addDateButton" class="cursor-pointer ml-32">
+                        <i class="fa-solid fa-calendar-week "></i>
+                    </button>
+    
+                </div>
+                <button id="addTask" class="flex items-center w-3/12 bg-[#2563EB] hover:bg-blue-800 rounded-md pl-4 text-white cursor-pointer">
+                    <i class="fa-solid fa-plus mr-2 font-medium"></i> Add Task
+                </button>
+            </div>
+        </div>
+        <div id="status" class="flex  justify-evenly items-center h-[8rem] w-[36rem] mt-6 bg-transparent rounded-md">
+            <button id="active" class="h-14 w-42 bg-[#2563EB] rounded-md text-white flex justify-center items-center text-[1.2rem] ">
+                <i class="fa-solid fa-list-check pr-10"></i>    Active Tasks
+            </button>
+            <button id="completed" class="h-14 w-42 bg-[#374151] rounded-md text-white flex justify-center items-center text-[1.2rem]">
+                <i class="fa-solid fa-square-check pr-10"></i>Completed
+            </button>
+
+        </div>
+        <div id="taskBox" class="flex flex-col justify-evenly items-center w-[36rem] mt-6 bg-[#1F2937] rounded-md">
+            
+            
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script type="module" src="toDo.js"></script>
+</body>
+</html>
